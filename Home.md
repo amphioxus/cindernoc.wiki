@@ -1,6 +1,6 @@
 # Cinder Nature of Code Examples 
 
-**Note: **I'm in the process of copying my code from BitBucket to Github, after the former stopped support for Mercurial. Here's the original wiki: [https://bitbucket.org/amphioxus/cindernoc/wiki/Home](https://bitbucket.org/amphioxus/cindernoc/wiki/Home)
+**Note:** I'm in the process of copying my code from BitBucket to Github, after the former stopped support for Mercurial. Here's the original wiki: [https://bitbucket.org/amphioxus/cindernoc/wiki/Home](https://bitbucket.org/amphioxus/cindernoc/wiki/Home)
 
 
 This project is my attempt at learning C++ by translating the [Processing](http://processing.org) / Java examples of Daniel Shiffman's book "[The Nature of Code](http://natureofcode.com)", using XCode 5 on Mac OS 10.8. I'm using [Cinder](http://libcinder.org) version 0.8.5.
