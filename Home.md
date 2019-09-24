@@ -4,7 +4,7 @@ This project is my attempt at learning C++ by translating the [Processing](http:
 
 This wiki serves as my notebook to keep track of my progress, to jot down things I learned along the way, and to function as an overview of all the projects. The source code for each project can be found in the [source tab](https://bitbucket.org/amphioxus/cindernoc/src) by drilling down to the project's corresponding directory. 
 
-* [[Chapter 1|NOC Chapter 1] - Vectors
+* [[Chapter 1|NOC Chapter 1]] - Vectors
 * [Chapter 2](NOC Chapter 2) - Forces
 * [Chapter 3](NOC Chapter 3) - Oscillations
 * [Chapter 4](NOC Chapter 4) - Particle Systems
